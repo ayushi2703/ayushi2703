@@ -10,7 +10,7 @@
 
 <div align="center">
 <a href="https://www.linkedin.com/in/ayushi2703"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-YOUR__USERNAME-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/ayushi2703"><img src="https://img.shields.io/badge/GitHub-YOUR__USERNAME-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </div>
 
 ---
